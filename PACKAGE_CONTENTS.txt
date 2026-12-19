@@ -1,0 +1,16 @@
+PACKAGE CONTENTS
+- index.html — website structure and content
+- styles.css — responsive visual design
+- app.js — browser-side interactions
+- README.md — run/deploy instructions and scope notes
+- PROJECT_DOCUMENTATION.md — concept and technical documentation
+- TOOLS_AI_DISCLOSURE.md — tools and AI assistance disclosure
+- ROUND1_SUBMISSION_DOCUMENT.docx — judge-facing submission document (fill the four real URLs)
+- WALKTHROUGH_VIDEO_SCRIPT.txt — 2–3 minute screen-recording script
+- SUBMISSION_STEPS_HINDI.txt — final submission steps in Hindi
+
+Not included because they require the team's own accounts/device:
+- Live hosted website URL
+- GitHub repository URL
+- Google Drive folder URL
+- Actual screen-recorded walkthrough video URL

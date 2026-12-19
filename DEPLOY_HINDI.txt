@@ -1,0 +1,7 @@
+सबमिट करने के 5 आसान स्टेप (सबसे तेज़ तरीका)
+1) netlify.com/drop खोलें -> इस पूरे फ़ोल्डर (index.html, styles.css, app.js, extras.css, extras.js) को ड्रैग-ड्रॉप करें -> आपको लाइव लिंक मिल जाएगा।
+2) GitHub पर नया repository बनाएँ, यही फ़ाइलें अपलोड करें -> Repo लिंक कॉपी करें।
+3) 2-3 मिनट की स्क्रीन रिकॉर्डिंग बनाएँ (WALKTHROUGH_VIDEO_SCRIPT.txt देखें), Google Drive में डालें।
+4) ROUND1_SUBMISSION_DOCUMENT.docx में चारों खाली लिंक भरें (Live, GitHub, Drive, Video)।
+5) Unstop पर वही DOCX सबमिट करें। डेडलाइन: 19 Dec 2026, 11:59 PM IST।
+ध्यान: लिंक कभी अंदाज़े से न लिखें, खोलकर जाँच लें।

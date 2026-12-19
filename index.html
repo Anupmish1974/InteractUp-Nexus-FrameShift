@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d1c">
+  <meta name="description" content="InteractUp — a launchpad for confident voices, real-world skills and meaningful connections.">
+  <title>InteractUp — Find your voice. Build your future.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="extras.css">
+</head>
+<body>
+  <div class="progress"></div><div class="spot"></div><div class="toast" role="status"></div>
+  <div class="announcement"><span class="live-dot"></span> A PAN-INDIA COMMUNITY FOR THE NEXT GENERATION OF LEADERS <a href="#community">Explore the ecosystem <span>↗</span></a></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="InteractUp home"><span class="brand-mark">i<span>u</span></span><span>interact<span class="brand-light">up</span><small>IDEAS INTO IMPACT</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#for-you">For you</a><a href="#journeys">Explore</a><a href="#programs">Programs</a><a href="#impact">Our impact</a><a href="#booth">Speaker booth</a><a href="#partner">Partner</a>
+      <a class="nav-cta" href="https://chat.whatsapp.com/LVXuFXetdjK0S8jAUXOZgh" target="_blank" rel="noreferrer">Join the community ↗</a>
+    </nav><button class="theme-btn" id="themeBtn" aria-label="Toggle light or dark theme">◐</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <canvas id="heroCanvas" aria-hidden="true"></canvas><div class="hero-grid"></div><div class="orb orb-one"></div><div class="orb orb-two"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> THE YOUTH ECOSYSTEM, REIMAGINED</div>
+        <h1>Your next chapter<br>starts <em>with a voice.</em></h1>
+        <p class="hero-lede">A place to speak up, skill up and show up. Connect with people who turn curiosity into confidence—and ideas into real-world impact.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#journeys">Find your path <span>↗</span></a><a class="button button-ghost" href="#community"><span class="play-icon">▶</span> Discover InteractUp</a></div>
+        <div class="hero-proof"><div class="avatar-stack"><i>A</i><i>R</i><i>S</i><i>+</i></div><span><b>One connected ecosystem.</b><br>Students · Professionals · Builders</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Abstract illustration of a connected youth community">
+        <div class="visual-label label-top">MAKE YOUR MOVE <span>01 / 04</span></div>
+        <canvas id="globe" aria-label="Interactive 3D globe of the InteractUp community. Drag to rotate." role="img"></canvas><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="core-card"><div class="core-symbol">✳</div><div class="core-title">GROW<br>TOGETHER.</div><div class="core-sub">Confidence is a team sport.</div></div>
+        <div class="float-card float-one"><span class="float-icon cyan">↗</span><div><b>Speak boldly</b><small>Find your voice</small></div></div>
+        <div class="float-card float-two"><span class="float-icon violet">⌘</span><div><b>Build for real</b><small>Learn by doing</small></div></div>
+        <div class="float-card float-three"><span class="float-icon orange">◎</span><div><b>Belong anywhere</b><small>Meet your people</small></div></div>
+        <div class="drag-hint">DRAG THE GLOBE ↻</div><div class="visual-label label-bottom">BUILT FOR EVERY AMBITION <span>INDIA + THE WORLD</span></div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 — A COMMUNITY THAT MOVES YOU</span></div>
+    </section>
+
+    <section class="reveal metrics" id="impact">
+      <div class="metric-intro"><span class="eyebrow">THE BIGGER PICTURE</span><h2>Small steps.<br><em>Collective momentum.</em></h2></div>
+      <div class="metric"><strong>6,000<span>+</span></strong><small>Community members</small></div>
+      <div class="metric"><strong>45<span>+</span></strong><small>Campus reach</small></div>
+      <div class="metric"><strong>120<span>+</span></strong><small>Speaking & debate showcases</small></div>
+      <p class="metric-note">A growing network of people learning, leading and making things happen together.</p>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div><span>Speak <b>✳</b></span><span>Lead <b>✳</b></span><span>Build <b>✳</b></span><span>Collaborate <b>✳</b></span><span>Compete <b>✳</b></span><span>Grow <b>✳</b></span><span>Speak <b>✳</b></span><span>Lead <b>✳</b></span><span>Build <b>✳</b></span><span>Collaborate <b>✳</b></span><span>Compete <b>✳</b></span><span>Grow <b>✳</b></span></div></div>
+<section class="aud reveal" id="for-you"><span class="eyebrow">ONE SITE. EVERY VISITOR.</span><h2 style="font:700 clamp(32px,5vw,64px)/1.05 var(--display);margin:10px 0 0">Who are you <em>here as?</em></h2>
+<div class="aud-tabs" role="tablist"><button class="aud-tab active" data-a="students" role="tab">Student</button><button class="aud-tab" data-a="colleges" role="tab">College</button><button class="aud-tab" data-a="companies" role="tab">Company</button><button class="aud-tab" data-a="communities" role="tab">Community</button></div><div class="aud-panel" id="audPanel" aria-live="polite"></div></section>
+<section class="xp reveal"><span class="eyebrow">WHAT HAPPENS INSIDE</span><h2 style="font:700 clamp(32px,5vw,64px)/1.05 var(--display);margin:10px 0 0">Four ways to <em>level up.</em></h2>
+<div class="xp-grid"><article class="xp-card tilt"><span>01</span><div><h3>National competitions</h3><p>Compete, showcase and earn recognition on a nationwide stage.</p></div></article><article class="xp-card tilt"><span>02</span><div><h3>Entrepreneurship</h3><p>Test ideas, pitch and learn execution alongside fellow builders.</p></div></article><article class="xp-card tilt"><span>03</span><div><h3>Leadership programs</h3><p>Grow communication, teamwork and the confidence to lead.</p></div></article><article class="xp-card tilt"><span>04</span><div><h3>Youth summits</h3><p>Network with young people and organisations across India and beyond.</p></div></article></div></section>
+<section class="reveal section journeys" id="journeys">
+      <div class="section-heading"><div><span class="eyebrow">START WHERE YOU ARE</span><h2>There’s more than<br><em>one way to grow.</em></h2></div><p>Choose the direction that feels right today. Your next opportunity is closer than you think.</p></div>
+      <div class="journey-grid">
+        <article class="journey-card student"><div class="card-top"><span>01 / STUDENTS</span><span class="card-arrow">↗</span></div><div class="journey-art art-student"><span class="art-ring"></span><span class="art-star">✳</span><span class="art-word">FIND<br>YOUR<br>VOICE.</span></div><h3>Make campus<br>your launchpad.</h3><p>Build confidence, meet ambitious peers and take on projects beyond the classroom.</p><a href="#programs" class="text-link">Explore student pathways <span>→</span></a></article>
+        <article class="journey-card professional"><div class="card-top"><span>02 / PROFESSIONALS</span><span class="card-arrow">↗</span></div><div class="journey-art art-pro"><span class="art-grid"></span><span class="art-word">CONNECT.<br>CONTRIBUTE.<br>GROW.</span><span class="art-orbit">◎</span></div><h3>Good people.<br>Better possibilities.</h3><p>Exchange ideas, expand your network and discover opportunities across disciplines.</p><a href="#programs" class="text-link">Explore professional circles <span>→</span></a></article>
+        <article class="journey-card builder"><div class="card-top"><span>03 / BUILDERS</span><span class="card-arrow">↗</span></div><div class="journey-art art-build"><span class="build-shape">✣</span><span class="art-word">IDEAS<br>DON’T BUILD<br>THEMSELVES.</span></div><h3>Turn “what if”<br>into “what’s next”.</h3><p>Find collaborators, test ideas and get closer to the people who can help you build.</p><a href="#programs" class="text-link">Explore builder pathways <span>→</span></a></article>
+      </div>
+    </section>
+
+    <section class="reveal feature-band" id="booth">
+      <div class="feature-copy"><span class="eyebrow">TRY IT. RIGHT NOW.</span><h2>30 seconds.<br><em>One brave start.</em></h2><p>Pick a prompt, speak your mind and practise showing up. No grades. No pressure. Just a little momentum.</p><div class="feature-tags"><span>✦ Impromptu speaking</span><span>✦ Stage confidence</span><span>✦ Daily practice</span></div></div>
+      <div class="booth-panel">
+        <div class="booth-head"><span><i class="live-dot"></i> SPEAKER BOOTH</span><span class="booth-status" id="boothStatus">READY WHEN YOU ARE</span></div>
+        <div class="booth-prompt" id="promptText">“If you could redesign one thing about student life, what would it be?”</div>
+        <div class="timer-wrap"><div class="timer" id="timer">00:30</div><div class="timer-track"><span id="timerBar"></span></div></div>
+        <div class="booth-controls"><button class="button button-primary" id="startTimer">Start challenge <span>→</span></button><button class="button button-outline" id="newPrompt">New prompt ↻</button></div>
+        <p class="booth-hint" id="boothHint">Take a breath. You’ve got this.</p>
+      </div>
+    </section>
+
+    <section class="reveal section programs" id="programs">
+      <div class="section-heading"><div><span class="eyebrow">THE INTERACTUP ECOSYSTEM</span><h2>One community.<br><em>Many ways forward.</em></h2></div><p>Explore experiences designed to help you learn by doing, find your people and create meaningful progress.</p></div>
+      <div class="program-layout">
+        <div class="program-tabs" role="tablist" aria-label="Program categories">
+          <button class="program-tab active" data-tab="voice" role="tab" aria-selected="true"><span>01</span> Voice & expression <b>↗</b></button>
+          <button class="program-tab" data-tab="career" role="tab" aria-selected="false"><span>02</span> Skills & careers <b>↗</b></button>
+          <button class="program-tab" data-tab="build" role="tab" aria-selected="false"><span>03</span> Startups & execution <b>↗</b></button>
+          <button class="program-tab" data-tab="belong" role="tab" aria-selected="false"><span>04</span> Community & global <b>↗</b></button>
+        </div>
+        <div class="program-content" id="programContent" aria-live="polite">
+          <div class="program-kicker">FIND YOUR EXPRESSION</div><h3>Make your ideas<br>impossible to ignore.</h3><p>Practise speaking, debate and storytelling in a supportive environment that helps confidence grow through action.</p>
+          <div class="program-pills"><span>Public speaking</span><span>Debate & JAM</span><span>Theatre</span><span>Fluency sessions</span></div>
+          <div class="program-footer"><span>01 / 04</span><a href="https://chat.whatsapp.com/LVXuFXetdjK0S8jAUXOZgh" target="_blank" rel="noreferrer">Find your circle ↗</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal section live-projects">
+      <div class="project-heading"><span class="eyebrow">LEARN BEYOND THE CLASSROOM</span><h2>Real-world work.<br><em>Real-world perspective.</em></h2><p>Get closer to how organisations work through collaborative, hands-on experiences.</p></div>
+      <div class="project-list">
+        <article><span class="project-num">01</span><div><h3>Research & market insights</h3><p>Explore questions, gather perspectives and turn observations into useful insights.</p></div><span class="project-type">RESEARCH</span><b>↗</b></article>
+        <article><span class="project-num">02</span><div><h3>Campus & community activation</h3><p>Bring people together around ideas, initiatives and meaningful participation.</p></div><span class="project-type">COMMUNITY</span><b>↗</b></article>
+        <article><span class="project-num">03</span><div><h3>Industry collaboration</h3><p>Work across disciplines and understand practical challenges through projects.</p></div><span class="project-type">COLLABORATION</span><b>↗</b></article>
+      </div>
+    </section>
+
+    <section class="reveal section finder" id="community">
+      <div class="finder-intro"><span class="eyebrow">A BETTER FIRST STEP</span><h2>Find your<br><em>kind of people.</em></h2><p>Tell us what you’re looking for. We’ll point you towards a good place to begin.</p></div>
+      <div class="finder-box">
+        <div class="finder-step" id="finderStep">01 — YOUR CURRENT CHAPTER</div>
+        <h3 id="finderQuestion">Which best describes you?</h3>
+        <div class="choice-list" id="choiceList">
+          <button data-value="student">I’m a student <span>→</span></button><button data-value="professional">I’m a working professional <span>→</span></button><button data-value="builder">I’m building an idea or venture <span>→</span></button><button data-value="explorer">I’m exploring what’s next <span>→</span></button>
+        </div>
+        <div class="finder-result" id="finderResult" hidden><span class="result-icon">✳</span><div><small>YOUR SUGGESTED START</small><h3 id="resultTitle">Core Student Community</h3><p id="resultText">Meet peers and explore speaking, skills and campus opportunities.</p><a href="https://chat.whatsapp.com/LVXuFXetdjK0S8jAUXOZgh" target="_blank" rel="noreferrer" class="text-link">Take the first step ↗</a></div></div>
+        <button class="reset-finder" id="resetFinder" hidden>↶ Start again</button>
+      </div>
+    </section>
+
+    <section class="partner reveal" id="partner"><span class="eyebrow">LET'S BUILD TOGETHER</span><h2 style="font:700 clamp(32px,5vw,64px)/1.05 var(--display);margin:10px 0 28px">Create a <em>partnership brief.</em></h2>
+<div class="partner-box"><form id="pForm" onsubmit="return false"><label for="pName">ORGANISATION NAME</label><input id="pName" placeholder="e.g. ABC Institute of Technology"><label for="pType">YOU ARE A</label><select id="pType"><option value="colleges">College / Institution</option><option value="companies">Company / Brand</option><option value="communities">Community / Startup</option></select>
+<label>INTERESTED IN</label><label style="display:inline;margin-right:14px;letter-spacing:0"><input type="checkbox" value="Events" checked style="width:auto"> Events</label><label style="display:inline;margin-right:14px;letter-spacing:0"><input type="checkbox" value="Internships / talent" style="width:auto"> Talent</label><label style="display:inline;letter-spacing:0"><input type="checkbox" value="Campus chapter" style="width:auto"> Chapter</label>
+<label for="pMsg">YOUR IDEA</label><textarea id="pMsg" rows="3" placeholder="Tell us how we could collaborate"></textarea></form>
+<div><div class="brief" id="brief" aria-live="polite"></div><div class="partner-actions"><button class="button button-primary" id="copyBrief">Copy brief</button><button class="button button-outline" id="waBrief">Open community chat ↗</button></div></div></div></section>
+<section class="cta-section">
+      <div class="cta-glow"></div><span class="eyebrow">YOUR PEOPLE ARE OUT THERE</span><h2>Don’t wait for<br>the perfect moment.<br><em>Make your move.</em></h2><a class="button button-light" href="https://chat.whatsapp.com/LVXuFXetdjK0S8jAUXOZgh" target="_blank" rel="noreferrer">Join InteractUp <span>↗</span></a><p>Open to curious minds. Built around collective growth.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">i<span>u</span></span><span>interact<span class="brand-light">up</span><small>IDEAS INTO IMPACT</small></span></a><p>Find your voice. Build your future. Grow together.</p><div class="footer-links"><a href="#journeys">Explore</a><a href="#programs">Programs</a><a href="#impact">Impact</a><a href="https://www.interactup.in/" target="_blank" rel="noreferrer">Current website ↗</a></div><small>© 2026 InteractUp concept reimagination · Built by Team FrameShift</small></footer>
+  <script src="app.js"></script>
+<script src="extras.js"></script>
+</body>
+</html>

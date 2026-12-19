@@ -1,0 +1,33 @@
+INTERACTUP NEXUS — TEAM FRAMESHIFT
+ROUND 1 WALKTHROUGH VIDEO SCRIPT (ABOUT 2–3 MINUTES)
+
+Before recording:
+- Open the deployed website in a browser.
+- Close unrelated tabs and notifications.
+- Record the browser window at a readable zoom (90–100%).
+- Make sure the live URL is visible at the beginning or end.
+- Demonstrate the interactions; do not just read the script.
+
+0:00–0:20 | INTRO
+“Hello, we are Team FrameShift. This is our Round 1 reimagination of the InteractUp website. Our design idea is simple: help young people quickly understand where they fit, what they can explore, and how they can take their next step. Our message is: Find your voice. Build your future. Grow together.”
+
+0:20–0:45 | HOMEPAGE AND AUDIENCES
+“Here is the landing experience. We have used a clean, high-contrast visual system with a dark navy foundation, aqua highlights and clear calls to action. The journey cards organise the experience around students, professionals and builders, while the rest of the page also welcomes community explorers.”
+
+0:45–1:15 | PROGRAM EXPLORER
+“Instead of presenting every initiative in one long list, the Programs section groups opportunities into four themes: Voice and Expression, Skills and Careers, Startups and Execution, and Community and Global. I will switch between the tabs to show how the content changes without leaving the page.”
+
+1:15–1:45 | SPEAKER BOOTH
+“The Speaker Booth is a small practice interaction. A visitor can shuffle a prompt and start a 30-second speaking challenge. The timer can be paused and resumed, and the visitor can try again. This prototype does not record or analyse audio.”
+
+1:45–2:10 | FIND YOUR CIRCLE
+“Find Your Circle helps visitors choose a starting pathway based on their current stage. I will select one option and show the suggested starting point. This recommendation runs locally in the browser and does not require an API key.”
+
+2:10–2:30 | RESPONSIVE DESIGN AND CLOSE
+“The layout adapts to mobile screens, with a compact navigation and responsive cards. This is a front-end concept prototype; production services such as login, registrations and live member data would require approved backend integrations. Thank you for reviewing Team FrameShift’s InteractUp Nexus reimagination.”
+
+Recording reminder:
+- Save the recording as MP4.
+- Upload it to the team's Google Drive folder.
+- Set access to “Anyone with the link — Viewer” if permitted by the event rules.
+- Paste the actual video URL into the submission DOCX.

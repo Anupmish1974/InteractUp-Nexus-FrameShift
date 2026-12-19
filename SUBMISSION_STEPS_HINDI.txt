@@ -1,0 +1,38 @@
+INTERACTUP NEXUS — SUBMISSION KE LIYE AAKHRI KAAM
+
+ZIP ko extract karne ke baad is folder mein website aur documents milenge.
+
+1) Website check:
+   - index.html ko Chrome mein kholiye.
+   - Menu, Programs ke chaar tabs, Speaker Booth timer aur Find Your Circle ko test kijiye.
+   - Mobile view bhi check kijiye.
+
+2) Website live karna:
+   - Netlify ya GitHub Pages par isi folder ko deploy kijiye.
+   - Deploy hone ke baad live URL ko Incognito/Private window mein kholkar check kijiye.
+   - Jo URL sach mein khul raha ho, wahi DOCX mein likhiye.
+
+3) Source code:
+   - Isi folder ki sabhi website files GitHub repository mein upload kijiye.
+   - Repository ka actual URL DOCX mein likhiye.
+
+4) Walkthrough video:
+   - WALKTHROUGH_VIDEO_SCRIPT.txt ke mutabik 2–3 minute ki screen recording banaiye.
+   - MP4 ko Google Drive folder mein upload kijiye.
+   - Video ka actual share URL DOCX mein likhiye.
+
+5) Google Drive:
+   - Website source, video aur project documents ko ek Drive folder mein rakhiye.
+   - Judges ko view access milna chahiye.
+   - Drive folder ka actual URL DOCX mein likhiye.
+
+6) Final DOCX:
+   - ROUND1_SUBMISSION_DOCUMENT.docx kholiye.
+   - Live Website, GitHub Repository, Google Drive Folder aur Walkthrough Video ke khaali fields mein apne actual URLs paste kijiye.
+   - File save karke wahi DOCX Unstop par submit kijiye.
+
+ZAROORI:
+- API key ki zaroorat nahi hai.
+- Live website, GitHub URL, Drive folder aur video URL ZIP se apne-aap nahi ban sakte; inke liye aapke hosting/GitHub/Google account aur screen recording ki zaroorat hai.
+- Koi bhi URL banakar ya andaze se mat likhiye.
+- Yeh official InteractUp website nahi, ek independent concept prototype hai.
